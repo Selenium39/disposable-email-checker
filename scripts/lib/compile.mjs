@@ -92,7 +92,7 @@ export function renderDatasetModule({ meta, publicSuffixes, tiers }) {
 // complete MIT notice for the medium tier in the file header.
 export function renderDomainsTxt({ meta, domains, mitText }) {
   const header = [
-    'Disposable email domain list - check.chat-tempmail.com',
+    'Disposable email domain list - disposable.chat-tempmail.com',
     'Built: ' + meta.builtAt,
     'Entries: ' + meta.total + ' (high ' + meta.tiers.high + ', medium ' + meta.tiers.medium + ', ours ' + meta.tiers.ours + ')',
     '',

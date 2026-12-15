@@ -1,6 +1,6 @@
 # disposable-email-checker
 
-Disposable email domain checker and free API for [check.chat-tempmail.com](https://check.chat-tempmail.com), deployed on Cloudflare Pages.
+Disposable email domain checker and free API for [disposable.chat-tempmail.com](https://disposable.chat-tempmail.com), deployed on Cloudflare Pages.
 
 - Static site, no framework and no runtime dependencies: English at `/`, Chinese at `/zh/`.
 - Two Pages Functions: `GET /api/v1/check?domain=` and `GET /api/v1/dataset`.

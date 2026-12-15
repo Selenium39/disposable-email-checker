@@ -32,5 +32,5 @@ export function request(url, headers) {
 }
 
 export function checkUrl(query) {
-  return 'https://check.chat-tempmail.com/api/v1/check' + (query || '');
+  return 'https://disposable.chat-tempmail.com/api/v1/check' + (query || '');
 }

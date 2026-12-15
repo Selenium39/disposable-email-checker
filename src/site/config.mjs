@@ -1,5 +1,5 @@
 // Site-wide constants.
-export const SITE_ORIGIN = 'https://check.chat-tempmail.com';
+export const SITE_ORIGIN = 'https://disposable.chat-tempmail.com';
 export const SITE_NAME = 'Disposable Email Checker';
 
 // Umami analytics, shared with chat-tempmail.com: one website-id, separated by

@@ -35,7 +35,7 @@ test('English page', () => {
   assert.match(html, /<html lang="en">/);
   assert.match(html, /<title>[^<]*Disposable Email Checker[^<]*<\/title>/);
   assert.match(html, /<meta name="description" content="[^"]*disposable[^"]*">/i);
-  assert.match(html, /<link rel="canonical" href="https:\/\/check\.chat-tempmail\.com\/">/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/disposable\.chat-tempmail\.com\/">/);
   assert.match(html, /hreflang="zh-Hans"/);
   assert.match(html, /<a href="https:\/\/chat-tempmail\.com" rel="noopener">/);
   assert.match(html, /id="check-form"/);
@@ -56,7 +56,7 @@ test('English page', () => {
 test('Chinese page', () => {
   const html = page('zh');
   assert.match(html, /<html lang="zh-Hans">/);
-  assert.match(html, /<link rel="canonical" href="https:\/\/check\.chat-tempmail\.com\/zh\/">/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/disposable\.chat-tempmail\.com\/zh\/">/);
   assert.match(html, /一次性邮箱检测器/);
   assert.match(html, /hreflang="en"/);
   assert.doesNotMatch(html, /\{\{/);
@@ -83,9 +83,9 @@ test('renderTemplate escapes values and rejects unknown keys', () => {
 
 test('sitemap, robots and routes', () => {
   const sitemap = buildSitemap('2026-12-15T08:00:00.000Z');
-  assert.match(sitemap, /<loc>https:\/\/check\.chat-tempmail\.com\/<\/loc>/);
-  assert.match(sitemap, /<loc>https:\/\/check\.chat-tempmail\.com\/zh\/<\/loc>/);
+  assert.match(sitemap, /<loc>https:\/\/disposable\.chat-tempmail\.com\/<\/loc>/);
+  assert.match(sitemap, /<loc>https:\/\/disposable\.chat-tempmail\.com\/zh\/<\/loc>/);
   assert.match(sitemap, /<lastmod>2026-12-15<\/lastmod>/);
-  assert.equal(buildRobots(), 'User-agent: *\nAllow: /\nSitemap: https://check.chat-tempmail.com/sitemap.xml\n');
+  assert.equal(buildRobots(), 'User-agent: *\nAllow: /\nSitemap: https://disposable.chat-tempmail.com/sitemap.xml\n');
   assert.deepEqual(JSON.parse(buildRoutes()), { version: 1, include: ['/api/*'], exclude: [] });
 });

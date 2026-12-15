@@ -4,7 +4,7 @@ import { onRequestGet } from '../functions/api/v1/dataset.js';
 import { DATA, isFixture } from './helpers/dataset.mjs';
 import { request } from './helpers/synthetic.mjs';
 
-const ENDPOINT = 'https://check.chat-tempmail.com/api/v1/dataset';
+const ENDPOINT = 'https://disposable.chat-tempmail.com/api/v1/dataset';
 const get = (headers) => onRequestGet({ request: request(ENDPOINT, headers) });
 
 test('dataset endpoint: tiers, builtAt, upstream SHA-256, sources, license', async () => {

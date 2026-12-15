@@ -12,7 +12,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const DEFAULT_DATASET_URL = 'https://check.chat-tempmail.com/api/v1/dataset';
+const DEFAULT_DATASET_URL = 'https://disposable.chat-tempmail.com/api/v1/dataset';
 
 export function decideDeploy({ current, live, force }) {
   if (force) return { deploy: true, reason: 'forced by workflow input' };

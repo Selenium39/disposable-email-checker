@@ -30,7 +30,7 @@ import { makeFixture } from './lib/fixture.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const RAW = 'https://raw.githubusercontent.com/';
-const USER_AGENT = 'disposable-email-checker-build (+https://check.chat-tempmail.com)';
+const USER_AGENT = 'disposable-email-checker-build (+https://disposable.chat-tempmail.com)';
 
 // The first candidate that answers with a non-empty body wins; the URL that
 // was actually used is recorded in meta.json.
