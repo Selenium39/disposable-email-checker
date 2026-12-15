@@ -1,0 +1,68 @@
+name: Daily data rebuild
+
+# Rebuilds the dataset from the upstream lists every day and deploys only when
+# an upstream file changed. A failed build stops the job before the deploy step,
+# so the previous deployment stays live.
+on:
+  schedule:
+    - cron: "17 3 * * *" # 03:17 UTC, off the top of the hour
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Deploy even if the upstream lists are unchanged (use after code changes)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-data-rebuild
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    name: Rebuild dataset and deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      # No npm dependencies: the build and the tests only need Node.js.
+      - name: Build dataset from the upstream lists
+        run: npm run build:data
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Build static site
+        run: npm run build:site
+
+      - name: Decide whether a deploy is needed
+        id: change
+        env:
+          FORCE_DEPLOY: ${ inputs.force }
+          DATASET_URL: https://disposable.chat-tempmail.com/api/v1/dataset
+        run: node scripts/deploy-if-changed.mjs
+
+      # Required repository secrets (Settings > Secrets and variables > Actions):
+      #   CLOUDFLARE_API_TOKEN  API token with Account > Cloudflare Pages > Edit
+      #   CLOUDFLARE_ACCOUNT_ID the account that owns the Pages project
+      # The Pages project "disposable-email-checker" must already exist.
+      - name: Deploy to Cloudflare Pages
+        if: steps.change.outputs.deploy == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::error::Missing repository secrets CLOUDFLARE_API_TOKEN and/or CLOUDFLARE_ACCOUNT_ID." >&2
+            exit 1
+          fi
+          npx --yes wrangler@4 pages deploy dist --project-name disposable-email-checker --branch main
