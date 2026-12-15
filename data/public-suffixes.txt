@@ -1,0 +1,1607 @@
+# Multi-label public suffixes from the ICANN section of the Public Suffix List.
+# Used to find the registrable domain during parent-domain matching: the walk
+# never goes past a public suffix, so "co.uk" itself can never match.
+#
+# This snapshot is a CURATED SUBSET: the common country-code second-level
+# categories. Run "npm run update:psl" to replace it with the complete ICANN
+# section from https://publicsuffix.org/list/publicsuffix.dat (MPL-2.0).
+#
+# One rule per line. "*" as the leftmost label is a wildcard; a leading "!"
+# marks an exception. Single-label rules are implicit and must not be listed.
+
+# ae
+co.ae
+net.ae
+org.ae
+sch.ae
+ac.ae
+gov.ae
+mil.ae
+# af
+com.af
+edu.af
+gov.af
+net.af
+org.af
+# ag
+co.ag
+com.ag
+net.ag
+nom.ag
+org.ag
+# ai
+com.ai
+net.ai
+off.ai
+org.ai
+# al
+com.al
+edu.al
+gov.al
+mil.al
+net.al
+org.al
+# am
+co.am
+com.am
+commune.am
+net.am
+org.am
+# ao
+co.ao
+ed.ao
+gv.ao
+it.ao
+og.ao
+pb.ao
+# ar
+com.ar
+edu.ar
+gob.ar
+gov.ar
+int.ar
+mil.ar
+net.ar
+org.ar
+tur.ar
+# at
+ac.at
+co.at
+gv.at
+or.at
+priv.at
+# au
+asn.au
+com.au
+edu.au
+gov.au
+id.au
+net.au
+org.au
+act.au
+nsw.au
+nt.au
+qld.au
+sa.au
+tas.au
+vic.au
+wa.au
+# aw
+com.aw
+# az
+biz.az
+com.az
+edu.az
+gov.az
+info.az
+int.az
+mil.az
+name.az
+net.az
+org.az
+pp.az
+pro.az
+# ba
+com.ba
+edu.ba
+gov.ba
+mil.ba
+net.ba
+org.ba
+# bb
+biz.bb
+co.bb
+com.bb
+edu.bb
+gov.bb
+info.bb
+net.bb
+org.bb
+store.bb
+tv.bb
+# bd
+ac.bd
+biz.bd
+com.bd
+coop.bd
+edu.bd
+gov.bd
+info.bd
+mil.bd
+net.bd
+org.bd
+press.bd
+pro.bd
+tv.bd
+# be
+ac.be
+# bf
+gov.bf
+# bh
+com.bh
+edu.bh
+gov.bh
+net.bh
+org.bh
+# bi
+co.bi
+com.bi
+edu.bi
+or.bi
+org.bi
+# bj
+asso.bj
+gouv.bj
+# bm
+com.bm
+edu.bm
+gov.bm
+net.bm
+org.bm
+# bn
+com.bn
+edu.bn
+gov.bn
+net.bn
+org.bn
+# bo
+com.bo
+edu.bo
+gob.bo
+int.bo
+mil.bo
+net.bo
+org.bo
+tv.bo
+web.bo
+info.bo
+me.bo
+co.bo
+# br
+adm.br
+adv.br
+agr.br
+am.br
+arq.br
+art.br
+ato.br
+bio.br
+blog.br
+bmd.br
+cim.br
+cng.br
+cnt.br
+com.br
+coop.br
+ecn.br
+eco.br
+edu.br
+emp.br
+eng.br
+esp.br
+etc.br
+eti.br
+far.br
+flog.br
+fm.br
+fnd.br
+fot.br
+fst.br
+g12.br
+ggf.br
+gov.br
+imb.br
+ind.br
+inf.br
+jor.br
+jus.br
+leg.br
+lel.br
+mat.br
+med.br
+mil.br
+mus.br
+nom.br
+not.br
+ntr.br
+odo.br
+ppg.br
+pro.br
+psc.br
+psi.br
+qsl.br
+radio.br
+rec.br
+slg.br
+srv.br
+taxi.br
+teo.br
+tmp.br
+trd.br
+tur.br
+tv.br
+vet.br
+vlog.br
+wiki.br
+zlg.br
+# bs
+com.bs
+edu.bs
+gov.bs
+net.bs
+org.bs
+# bt
+com.bt
+edu.bt
+gov.bt
+net.bt
+org.bt
+# bw
+co.bw
+org.bw
+# by
+gov.by
+mil.by
+com.by
+of.by
+# bz
+com.bz
+edu.bz
+gov.bz
+net.bz
+org.bz
+# ca
+ab.ca
+bc.ca
+mb.ca
+nb.ca
+nf.ca
+nl.ca
+ns.ca
+nt.ca
+nu.ca
+on.ca
+pe.ca
+qc.ca
+sk.ca
+yk.ca
+gc.ca
+# cd
+gov.cd
+# ci
+org.ci
+or.ci
+com.ci
+co.ci
+edu.ci
+ed.ci
+ac.ci
+net.ci
+go.ci
+asso.ci
+int.ci
+presse.ci
+md.ci
+gouv.ci
+# ck
+*.ck
+!www.ck
+# cm
+gov.cm
+# cn
+ac.cn
+com.cn
+edu.cn
+gov.cn
+net.cn
+org.cn
+mil.cn
+ah.cn
+bj.cn
+cq.cn
+fj.cn
+gd.cn
+gs.cn
+gz.cn
+gx.cn
+ha.cn
+hb.cn
+he.cn
+hi.cn
+hk.cn
+hl.cn
+hn.cn
+jl.cn
+js.cn
+jx.cn
+ln.cn
+mo.cn
+nm.cn
+nx.cn
+qh.cn
+sc.cn
+sd.cn
+sh.cn
+sn.cn
+sx.cn
+tj.cn
+tw.cn
+xj.cn
+xz.cn
+yn.cn
+zj.cn
+# co
+com.co
+edu.co
+gov.co
+mil.co
+net.co
+nom.co
+org.co
+info.co
+rec.co
+web.co
+# cr
+ac.cr
+co.cr
+ed.cr
+fi.cr
+go.cr
+or.cr
+sa.cr
+# cu
+com.cu
+edu.cu
+org.cu
+net.cu
+gov.cu
+inf.cu
+# cv
+com.cv
+edu.cv
+org.cv
+gov.cv
+# cw
+com.cw
+edu.cw
+net.cw
+org.cw
+# cx
+gov.cx
+# cy
+ac.cy
+biz.cy
+com.cy
+ekloges.cy
+gov.cy
+ltd.cy
+net.cy
+org.cy
+press.cy
+pro.cy
+tm.cy
+# dj
+art.dj
+com.dj
+edu.dj
+gov.dj
+int.dj
+mil.dj
+name.dj
+net.dj
+org.dj
+# dm
+com.dm
+net.dm
+org.dm
+edu.dm
+gov.dm
+# do
+art.do
+com.do
+edu.do
+gob.do
+gov.do
+mil.do
+net.do
+org.do
+sld.do
+web.do
+# dz
+art.dz
+asso.dz
+com.dz
+edu.dz
+gov.dz
+org.dz
+net.dz
+pol.dz
+soc.dz
+tm.dz
+# ec
+com.ec
+info.ec
+net.ec
+fin.ec
+med.ec
+pro.ec
+org.ec
+edu.ec
+gov.ec
+mil.ec
+# ee
+edu.ee
+gov.ee
+riik.ee
+lib.ee
+med.ee
+com.ee
+pri.ee
+aip.ee
+org.ee
+fie.ee
+# eg
+com.eg
+edu.eg
+eun.eg
+gov.eg
+mil.eg
+name.eg
+net.eg
+org.eg
+sci.eg
+# er
+*.er
+# es
+com.es
+nom.es
+org.es
+gob.es
+edu.es
+# et
+com.et
+gov.et
+org.et
+edu.et
+biz.et
+name.et
+info.et
+net.et
+# fi
+aland.fi
+# fj
+ac.fj
+biz.fj
+com.fj
+gov.fj
+info.fj
+mil.fj
+name.fj
+net.fj
+org.fj
+pro.fj
+# fk
+*.fk
+# fm
+com.fm
+edu.fm
+net.fm
+org.fm
+# fr
+asso.fr
+com.fr
+gouv.fr
+nom.fr
+prd.fr
+tm.fr
+# ge
+com.ge
+edu.ge
+gov.ge
+org.ge
+mil.ge
+net.ge
+pvt.ge
+# gg
+co.gg
+net.gg
+org.gg
+# gh
+com.gh
+edu.gh
+gov.gh
+org.gh
+mil.gh
+# gi
+com.gi
+ltd.gi
+gov.gi
+mod.gi
+edu.gi
+org.gi
+# gl
+co.gl
+com.gl
+edu.gl
+net.gl
+org.gl
+# gn
+ac.gn
+com.gn
+edu.gn
+gov.gn
+org.gn
+net.gn
+# gp
+com.gp
+net.gp
+mobi.gp
+edu.gp
+org.gp
+asso.gp
+# gr
+com.gr
+edu.gr
+net.gr
+org.gr
+gov.gr
+# gt
+com.gt
+edu.gt
+gob.gt
+ind.gt
+mil.gt
+net.gt
+org.gt
+# gu
+com.gu
+edu.gu
+gov.gu
+net.gu
+org.gu
+# gy
+co.gy
+com.gy
+edu.gy
+gov.gy
+net.gy
+org.gy
+# hk
+com.hk
+edu.hk
+gov.hk
+idv.hk
+net.hk
+org.hk
+# hn
+com.hn
+edu.hn
+org.hn
+net.hn
+mil.hn
+gob.hn
+# hr
+iz.hr
+from.hr
+name.hr
+com.hr
+# ht
+com.ht
+shop.ht
+firm.ht
+info.ht
+adult.ht
+net.ht
+pro.ht
+org.ht
+med.ht
+art.ht
+coop.ht
+pol.ht
+asso.ht
+edu.ht
+rel.ht
+gouv.ht
+perso.ht
+# hu
+co.hu
+info.hu
+org.hu
+priv.hu
+sport.hu
+tm.hu
+# id
+ac.id
+biz.id
+co.id
+desa.id
+go.id
+mil.id
+my.id
+net.id
+or.id
+ponpes.id
+sch.id
+web.id
+# ie
+gov.ie
+# il
+ac.il
+co.il
+gov.il
+idf.il
+k12.il
+muni.il
+org.il
+# im
+ac.im
+com.im
+gov.im
+net.im
+org.im
+tt.im
+tv.im
+# in
+ac.in
+co.in
+edu.in
+firm.in
+gen.in
+gov.in
+ind.in
+mil.in
+net.in
+nic.in
+org.in
+res.in
+# io
+com.io
+gov.io
+# iq
+gov.iq
+edu.iq
+mil.iq
+com.iq
+org.iq
+net.iq
+# ir
+ac.ir
+co.ir
+gov.ir
+id.ir
+net.ir
+org.ir
+sch.ir
+# is
+net.is
+com.is
+edu.is
+gov.is
+org.is
+int.is
+# it
+gov.it
+edu.it
+# je
+co.je
+net.je
+org.je
+# jm
+*.jm
+# jo
+com.jo
+edu.jo
+gov.jo
+mil.jo
+name.jo
+net.jo
+org.jo
+# jp
+ac.jp
+ad.jp
+co.jp
+ed.jp
+go.jp
+gr.jp
+lg.jp
+ne.jp
+or.jp
+# ke
+ac.ke
+co.ke
+go.ke
+info.ke
+me.ke
+mobi.ke
+ne.ke
+or.ke
+sc.ke
+# kg
+org.kg
+net.kg
+com.kg
+edu.kg
+gov.kg
+mil.kg
+# kh
+*.kh
+# ki
+edu.ki
+biz.ki
+net.ki
+org.ki
+gov.ki
+info.ki
+com.ki
+# km
+org.km
+nom.km
+gov.km
+edu.km
+mil.km
+ass.km
+com.km
+# kn
+net.kn
+org.kn
+edu.kn
+gov.kn
+# kp
+com.kp
+edu.kp
+gov.kp
+org.kp
+rep.kp
+tra.kp
+# kr
+ac.kr
+co.kr
+es.kr
+go.kr
+hs.kr
+kg.kr
+mil.kr
+ms.kr
+ne.kr
+or.kr
+pe.kr
+re.kr
+sc.kr
+# kw
+*.kw
+# ky
+com.ky
+edu.ky
+net.ky
+org.ky
+# kz
+org.kz
+edu.kz
+net.kz
+gov.kz
+com.kz
+mil.kz
+# la
+int.la
+net.la
+info.la
+edu.la
+gov.la
+per.la
+com.la
+org.la
+# lb
+com.lb
+edu.lb
+gov.lb
+net.lb
+org.lb
+# lc
+com.lc
+net.lc
+co.lc
+org.lc
+edu.lc
+gov.lc
+# lk
+ac.lk
+assn.lk
+com.lk
+edu.lk
+gov.lk
+grp.lk
+hotel.lk
+int.lk
+ltd.lk
+net.lk
+ngo.lk
+org.lk
+sch.lk
+soc.lk
+web.lk
+# lr
+com.lr
+edu.lr
+gov.lr
+org.lr
+net.lr
+# ls
+ac.ls
+co.ls
+org.ls
+# lt
+gov.lt
+# lv
+com.lv
+edu.lv
+gov.lv
+org.lv
+mil.lv
+id.lv
+net.lv
+asn.lv
+conf.lv
+# ly
+com.ly
+net.ly
+gov.ly
+plc.ly
+edu.ly
+sch.ly
+med.ly
+org.ly
+id.ly
+# ma
+co.ma
+net.ma
+gov.ma
+org.ma
+ac.ma
+# mc
+tm.mc
+asso.mc
+# me
+co.me
+net.me
+org.me
+edu.me
+ac.me
+gov.me
+its.me
+priv.me
+# mg
+org.mg
+nom.mg
+gov.mg
+prd.mg
+tm.mg
+edu.mg
+mil.mg
+com.mg
+co.mg
+# mk
+com.mk
+org.mk
+net.mk
+edu.mk
+gov.mk
+inf.mk
+name.mk
+# ml
+com.ml
+edu.ml
+gouv.ml
+gov.ml
+net.ml
+org.ml
+presse.ml
+# mm
+*.mm
+# mn
+gov.mn
+edu.mn
+org.mn
+# mo
+com.mo
+net.mo
+org.mo
+edu.mo
+gov.mo
+# mr
+gov.mr
+# ms
+com.ms
+net.ms
+org.ms
+gov.ms
+edu.ms
+# mt
+com.mt
+edu.mt
+net.mt
+org.mt
+# mu
+com.mu
+net.mu
+org.mu
+gov.mu
+ac.mu
+co.mu
+or.mu
+# mv
+aero.mv
+biz.mv
+com.mv
+coop.mv
+edu.mv
+gov.mv
+info.mv
+int.mv
+mil.mv
+museum.mv
+name.mv
+net.mv
+org.mv
+pro.mv
+tv.mv
+# mw
+ac.mw
+biz.mw
+co.mw
+com.mw
+coop.mw
+edu.mw
+gov.mw
+int.mw
+museum.mw
+net.mw
+org.mw
+tv.mw
+# mx
+com.mx
+org.mx
+gob.mx
+edu.mx
+net.mx
+# my
+com.my
+net.my
+org.my
+gov.my
+edu.my
+mil.my
+name.my
+# mz
+ac.mz
+adv.mz
+co.mz
+edu.mz
+gov.mz
+mil.mz
+net.mz
+org.mz
+# na
+info.na
+pro.na
+name.na
+school.na
+org.na
+com.na
+net.na
+edu.na
+# nc
+asso.nc
+nom.nc
+# nf
+com.nf
+net.nf
+org.nf
+edu.nf
+gov.nf
+# ng
+com.ng
+edu.ng
+gov.ng
+i.ng
+mil.ng
+mobi.ng
+name.ng
+net.ng
+org.ng
+sch.ng
+# ni
+ac.ni
+biz.ni
+co.ni
+com.ni
+edu.ni
+gob.ni
+in.ni
+info.ni
+int.ni
+mil.ni
+net.ni
+nom.ni
+org.ni
+web.ni
+# no
+fylkesbibl.no
+folkebibl.no
+idrett.no
+mil.no
+priv.no
+# np
+com.np
+edu.np
+gov.np
+mil.np
+net.np
+org.np
+# nz
+ac.nz
+co.nz
+cri.nz
+geek.nz
+gen.nz
+govt.nz
+health.nz
+iwi.nz
+kiwi.nz
+maori.nz
+mil.nz
+net.nz
+org.nz
+parliament.nz
+school.nz
+# om
+co.om
+com.om
+edu.om
+gov.om
+med.om
+museum.om
+net.om
+org.om
+pro.om
+# pa
+ac.pa
+com.pa
+edu.pa
+gob.pa
+gov.pa
+net.pa
+org.pa
+sld.pa
+# pe
+com.pe
+edu.pe
+gob.pe
+mil.pe
+net.pe
+nom.pe
+org.pe
+# pf
+com.pf
+org.pf
+edu.pf
+# pg
+com.pg
+net.pg
+org.pg
+# ph
+com.ph
+net.ph
+org.ph
+gov.ph
+edu.ph
+ngo.ph
+mil.ph
+i.ph
+# pk
+biz.pk
+com.pk
+edu.pk
+fam.pk
+gok.pk
+gon.pk
+gop.pk
+gos.pk
+gov.pk
+gtp.pk
+info.pk
+net.pk
+org.pk
+web.pk
+# pl
+com.pl
+net.pl
+org.pl
+edu.pl
+gov.pl
+info.pl
+mil.pl
+waw.pl
+biz.pl
+# pn
+gov.pn
+co.pn
+org.pn
+edu.pn
+net.pn
+# pr
+com.pr
+net.pr
+org.pr
+gov.pr
+edu.pr
+isla.pr
+pro.pr
+biz.pr
+info.pr
+name.pr
+est.pr
+prof.pr
+ac.pr
+# ps
+edu.ps
+gov.ps
+sec.ps
+plo.ps
+com.ps
+org.ps
+net.ps
+# pt
+com.pt
+edu.pt
+gov.pt
+int.pt
+net.pt
+nome.pt
+org.pt
+pub.pt
+# pw
+co.pw
+ne.pw
+or.pw
+ed.pw
+go.pw
+belau.pw
+# py
+com.py
+coop.py
+edu.py
+gov.py
+mil.py
+net.py
+org.py
+# qa
+com.qa
+edu.qa
+gov.qa
+mil.qa
+name.qa
+net.qa
+org.qa
+sch.qa
+# ro
+com.ro
+org.ro
+tm.ro
+nt.ro
+nom.ro
+info.ro
+rec.ro
+arts.ro
+firm.ro
+store.ro
+www.ro
+# rs
+ac.rs
+co.rs
+edu.rs
+gov.rs
+in.rs
+org.rs
+# ru
+ac.ru
+edu.ru
+gov.ru
+int.ru
+mil.ru
+test.ru
+com.ru
+net.ru
+org.ru
+pp.ru
+msk.ru
+spb.ru
+# rw
+ac.rw
+co.rw
+coop.rw
+gov.rw
+mil.rw
+net.rw
+org.rw
+# sa
+com.sa
+net.sa
+org.sa
+gov.sa
+edu.sa
+med.sa
+pub.sa
+sch.sa
+# sb
+com.sb
+edu.sb
+gov.sb
+net.sb
+org.sb
+# sc
+com.sc
+gov.sc
+net.sc
+org.sc
+edu.sc
+# sd
+com.sd
+net.sd
+org.sd
+edu.sd
+med.sd
+tv.sd
+gov.sd
+info.sd
+# se
+brand.se
+fh.se
+fhsk.se
+fhv.se
+komforb.se
+org.se
+pp.se
+press.se
+tm.se
+# sg
+com.sg
+net.sg
+org.sg
+gov.sg
+edu.sg
+per.sg
+# sh
+com.sh
+net.sh
+gov.sh
+org.sh
+mil.sh
+# sl
+com.sl
+net.sl
+edu.sl
+gov.sl
+org.sl
+# sn
+art.sn
+com.sn
+edu.sn
+gouv.sn
+org.sn
+perso.sn
+univ.sn
+# so
+com.so
+net.so
+org.so
+edu.so
+gov.so
+me.so
+# ss
+com.ss
+net.ss
+org.ss
+edu.ss
+gov.ss
+me.ss
+biz.ss
+info.ss
+# st
+co.st
+com.st
+consulado.st
+edu.st
+embaixada.st
+gov.st
+mil.st
+net.st
+org.st
+principe.st
+saotome.st
+store.st
+# sv
+com.sv
+edu.sv
+gob.sv
+org.sv
+red.sv
+# sx
+gov.sx
+# sy
+com.sy
+edu.sy
+gov.sy
+mil.sy
+net.sy
+org.sy
+# sz
+co.sz
+ac.sz
+org.sz
+# th
+ac.th
+co.th
+go.th
+in.th
+mi.th
+net.th
+or.th
+# tj
+ac.tj
+biz.tj
+co.tj
+com.tj
+edu.tj
+go.tj
+gov.tj
+int.tj
+mil.tj
+name.tj
+net.tj
+nic.tj
+org.tj
+test.tj
+web.tj
+# tl
+gov.tl
+# tm
+com.tm
+co.tm
+org.tm
+edu.tm
+gov.tm
+mil.tm
+net.tm
+# tn
+com.tn
+ens.tn
+fin.tn
+gov.tn
+ind.tn
+info.tn
+intl.tn
+mincom.tn
+nat.tn
+org.tn
+perso.tn
+rnrt.tn
+rns.tn
+rnu.tn
+tourism.tn
+# to
+com.to
+gov.to
+net.to
+org.to
+edu.to
+mil.to
+# tr
+av.tr
+bbs.tr
+bel.tr
+biz.tr
+com.tr
+dr.tr
+edu.tr
+gen.tr
+gov.tr
+info.tr
+k12.tr
+kisi.tr
+mil.tr
+name.tr
+nc.tr
+net.tr
+org.tr
+pol.tr
+tel.tr
+tsk.tr
+tv.tr
+web.tr
+# tt
+co.tt
+com.tt
+org.tt
+net.tt
+biz.tt
+info.tt
+pro.tt
+edu.tt
+gov.tt
+# tw
+club.tw
+com.tw
+ebiz.tw
+edu.tw
+game.tw
+gov.tw
+idv.tw
+mil.tw
+net.tw
+org.tw
+# tz
+ac.tz
+co.tz
+go.tz
+hotel.tz
+info.tz
+me.tz
+mil.tz
+mobi.tz
+ne.tz
+or.tz
+sc.tz
+tv.tz
+# ua
+com.ua
+edu.ua
+gov.ua
+in.ua
+net.ua
+org.ua
+kyiv.ua
+kiev.ua
+# ug
+co.ug
+or.ug
+ac.ug
+sc.ug
+go.ug
+ne.ug
+com.ug
+org.ug
+# uk
+ac.uk
+co.uk
+gov.uk
+ltd.uk
+me.uk
+net.uk
+nhs.uk
+org.uk
+plc.uk
+police.uk
+sch.uk
+# uy
+com.uy
+edu.uy
+gub.uy
+mil.uy
+net.uy
+org.uy
+# uz
+com.uz
+co.uz
+net.uz
+org.uz
+# vc
+com.vc
+net.vc
+org.vc
+gov.vc
+edu.vc
+mil.vc
+# ve
+com.ve
+edu.ve
+gob.ve
+info.ve
+mil.ve
+net.ve
+org.ve
+web.ve
+# vi
+com.vi
+edu.vi
+gov.vi
+net.vi
+org.vi
+# vn
+ac.vn
+biz.vn
+com.vn
+edu.vn
+gov.vn
+health.vn
+info.vn
+int.vn
+mil.vn
+name.vn
+net.vn
+org.vn
+pro.vn
+# vu
+com.vu
+edu.vu
+net.vu
+org.vu
+# ws
+com.ws
+net.ws
+org.ws
+gov.ws
+edu.ws
+# ye
+com.ye
+edu.ye
+gov.ye
+net.ye
+mil.ye
+org.ye
+# za
+ac.za
+agric.za
+alt.za
+co.za
+edu.za
+gov.za
+grondar.za
+law.za
+mil.za
+net.za
+ngo.za
+nic.za
+nis.za
+nom.za
+org.za
+school.za
+tm.za
+web.za
+# zm
+ac.zm
+biz.zm
+co.zm
+com.zm
+edu.zm
+gov.zm
+info.zm
+mil.zm
+net.zm
+org.zm
+sch.zm
+# zw
+ac.zw
+co.zw
+gov.zw
+mil.zw
+org.zw

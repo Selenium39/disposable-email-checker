@@ -1,0 +1,109 @@
+# Allowlist guardrail: domains that must always return verdict "none".
+# Mainstream mailbox providers and privacy relays that forward to a real mailbox.
+# Read at build time by scripts/build-data.mjs. Subdomains inherit "none" through
+# the parent-domain walk, and an allowlist hit overrides every upstream list.
+# Keep this list small and boring. Never add a domain that hands out throwaway inboxes.
+
+# Google
+gmail.com
+googlemail.com
+
+# Microsoft
+outlook.com
+hotmail.com
+live.com
+msn.com
+outlook.fr
+outlook.de
+outlook.es
+outlook.it
+hotmail.co.uk
+hotmail.fr
+hotmail.de
+hotmail.it
+hotmail.es
+live.co.uk
+live.fr
+live.de
+live.nl
+live.ca
+live.com.au
+
+# Yahoo
+yahoo.com
+yahoo.co.uk
+yahoo.co.jp
+yahoo.fr
+yahoo.de
+yahoo.it
+yahoo.es
+yahoo.ca
+yahoo.com.au
+yahoo.com.br
+yahoo.co.in
+yahoo.com.mx
+yahoo.com.ar
+ymail.com
+rocketmail.com
+
+# Apple
+icloud.com
+me.com
+mac.com
+privaterelay.appleid.com
+
+# AOL
+aol.com
+
+# Proton
+proton.me
+protonmail.com
+pm.me
+
+# Other mainstream mailbox providers
+gmx.com
+gmx.net
+gmx.de
+web.de
+mail.com
+email.com
+zoho.com
+yandex.com
+yandex.ru
+mail.ru
+bk.ru
+inbox.ru
+list.ru
+qq.com
+163.com
+126.com
+yeah.net
+sina.com
+foxmail.com
+naver.com
+daum.net
+hanmail.net
+orange.fr
+free.fr
+laposte.net
+t-online.de
+libero.it
+virgilio.it
+fastmail.com
+hey.com
+tutanota.com
+tuta.io
+mailbox.org
+posteo.de
+mailfence.com
+startmail.com
+hushmail.com
+
+# Privacy relays (forward to a real mailbox)
+duck.com
+mozmail.com
+relay.firefox.com
+simplelogin.com
+addy.io
+anonaddy.com
+anonaddy.me

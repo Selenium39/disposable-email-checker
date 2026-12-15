@@ -1,0 +1,7 @@
+node_modules/
+dist/
+src/generated/
+.wrangler/
+.claude/
+*.log
+.DS_Store

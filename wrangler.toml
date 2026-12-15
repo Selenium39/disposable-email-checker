@@ -1,0 +1,13 @@
+# Cloudflare Pages project: disposable-email-checker (check.chat-tempmail.com)
+# Read by "wrangler pages deploy" (see .github/workflows/daily-build.yml).
+name = "disposable-email-checker"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "dist"
+
+# Function logs are OFF so the free Observability quota is not consumed.
+# To sample instead of disabling, replace the block below with (key names depend on the wrangler version):
+#   [observability.logs]
+#   enabled = true
+#   head_sampling_rate = 0.01
+[observability]
+enabled = false

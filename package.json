@@ -1,0 +1,19 @@
+{
+  "name": "disposable-email-checker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Disposable email domain checker and free API for check.chat-tempmail.com",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build:data": "node scripts/build-data.mjs",
+    "build:data:fixture": "node scripts/build-data.mjs --fixture",
+    "build:site": "node scripts/build-site.mjs",
+    "build": "npm run build:data && npm run build:site",
+    "pretest": "node scripts/ensure-dataset.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "update:psl": "node scripts/update-psl.mjs"
+  }
+}
