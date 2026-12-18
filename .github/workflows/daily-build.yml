@@ -47,7 +47,7 @@ jobs:
       - name: Decide whether a deploy is needed
         id: change
         env:
-          FORCE_DEPLOY: ${ inputs.force }
+          FORCE_DEPLOY: ${{  inputs.force }}
           DATASET_URL: https://disposable.chat-tempmail.com/api/v1/dataset
         run: node scripts/deploy-if-changed.mjs
 
@@ -58,8 +58,8 @@ jobs:
       - name: Deploy to Cloudflare Pages
         if: steps.change.outputs.deploy == 'true'
         env:
-          CLOUDFLARE_API_TOKEN: ${ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
             echo "::error::Missing repository secrets CLOUDFLARE_API_TOKEN and/or CLOUDFLARE_ACCOUNT_ID." >&2
