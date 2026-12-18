@@ -47,7 +47,7 @@ jobs:
       - name: Decide whether a deploy is needed
         id: change
         env:
-          FORCE_DEPLOY: ${{  inputs.force }}
+          FORCE_DEPLOY: ${{ inputs.force }}
           DATASET_URL: https://disposable.chat-tempmail.com/api/v1/dataset
         run: node scripts/deploy-if-changed.mjs
 
